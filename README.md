@@ -64,7 +64,8 @@ O FreteFlow está sendo construído gradualmente, começando pelos fundamentos d
 
 **Paulo Henrique**
 
-GitHub: [@phzdev7](https://github.com/phzdev7)
+- GitHub: [@phzdev7](https://github.com/phzdev7)
+- LinkedIn: [Paulo Henrique](https://www.linkedin.com/in/paulo-henrique-alves-rodrigues/)
 
 ---
 
