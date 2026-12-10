@@ -1,112 +1,61 @@
-# 🚚 FreteFlow API
+## 🚀 Funcionalidades
 
-**Transportation Management REST API**
+### Gerenciamento de veículos (CRUD)
 
-API REST desenvolvida em Java e Spring Boot para gerenciamento de operações logísticas, clientes, veículos, cotações de frete e acompanhamento de transportes.
+- [x] Cadastrar veículos
+- [x] Listar todos os veículos
+- [x] Buscar veículo por ID
+- [x] Atualizar dados de veículos
+- [x] Excluir veículos
 
-O FreteFlow é um projeto de aprendizado e portfólio, desenvolvido com foco em boas práticas de programação Back-end, arquitetura em camadas e integração com banco de dados relacional.
-
-## 🎯 Objetivo
-
-Desenvolver uma API capaz de centralizar operações de uma empresa de transporte de cargas, permitindo gerenciar solicitações de frete, calcular cotações e acompanhar entregas.
-
-## 🛠️ Tecnologias
+### Tecnologias utilizadas
 
 - Java 25
-- Spring Boot 4.2
-- Maven
+- Spring Boot
 - Spring Web
 - Spring Data JPA
 - Hibernate
-- MySQL 8
-- MySQL Connector/J
-- Git e GitHub
+- MySQL
+- Maven
 
-## 🏗️ Arquitetura
+## 🔗 Endpoints da API
 
-O projeto utiliza uma arquitetura em camadas:
+Base URL: `http://localhost:8080`
 
-- **Controller:** recebe e responde às requisições HTTP.
-- **Service:** concentra as regras de negócio.
-- **Repository:** realiza o acesso aos dados utilizando Spring Data JPA.
-- **Model:** representa as entidades do sistema.
+| Método | Endpoint | Descrição |
+|---|---|---|
+| POST | `/api/veiculos` | Cadastrar veículo |
+| GET | `/api/veiculos` | Listar veículos |
+| GET | `/api/veiculos/{id}` | Buscar veículo por ID |
+| PUT | `/api/veiculos/{id}` | Atualizar veículo |
+| DELETE | `/api/veiculos/{id}` | Excluir veículo |
 
-### 📁 Estrutura do projeto
+### Exemplo de cadastro (POST)
 
-```text
-com.freteflow
-├── controller
-├── model
-├── repository
-├── service
-└── FreteflowApplication.java
+Endpoint: `/api/veiculos`
+
+```json
+{
+  "modelo": "Volvo FH",
+  "placa": "ABC1D23",
+  "capacidadeCarga": 18.5,
+  "ano": 2022,
+  "disponivel": true
+}
 ```
 
-## 🗄️ Banco de dados
+### Exemplo de atualização (PUT)
 
-O projeto utiliza MySQL como sistema de gerenciamento de banco de dados.
+Endpoint: `/api/veiculos/1`
 
-A integração é realizada através do Spring Data JPA e Hibernate.
+```json
+{
+  "modelo": "Mercedes-Benz Actros",
+  "placa": "ABC1D23",
+  "capacidadeCarga": 20.0,
+  "ano": 2024,
+  "disponivel": false
+}
+```
 
-As entidades mapeadas atualmente são:
-
-- `Cliente`
-- `Frete`
-- `Veiculos`
-
-O Hibernate está configurado para atualizar automaticamente a estrutura das tabelas durante o desenvolvimento.
-
-## 📦 Funcionalidades
-
-### Implementadas
-
-- [x] Configuração inicial do Spring Boot.
-- [x] Integração com MySQL.
-- [x] Configuração do Spring Data JPA.
-- [x] Mapeamento das entidades com Hibernate.
-- [x] Criação automática das tabelas no banco de dados.
-- [x] Endpoint básico para verificação da API.
-
-### Em desenvolvimento / planejadas
-
-- [ ] Cadastro e gerenciamento de clientes.
-- [ ] Cadastro e gerenciamento de veículos.
-- [ ] Criação de solicitações de frete.
-- [ ] Cálculo de cotações.
-- [ ] Gerenciamento de transportes.
-- [ ] Acompanhamento de status das entregas.
-- [ ] Validação de dados.
-- [ ] Tratamento global de exceções.
-- [ ] Autenticação e controle de acesso.
-- [ ] Relatórios operacionais.
-
-## 📚 Objetivos de aprendizado
-
-Durante o desenvolvimento, serão estudados:
-
-- Desenvolvimento de APIs REST.
-- Programação Orientada a Objetos com Java.
-- Spring Boot e seu ecossistema.
-- Persistência de dados com JPA e Hibernate.
-- Arquitetura em camadas.
-- Validação e tratamento de exceções.
-- Autenticação e segurança.
-- Testes automatizados.
-- Documentação de APIs.
-
-## 🚧 Status do projeto
-
-**Em desenvolvimento.**
-
-O FreteFlow está sendo construído gradualmente, começando pela estrutura da API, integração com banco de dados e persistência de entidades, evoluindo posteriormente para as regras de negócio e funcionalidades logísticas.
-
-## 👨‍💻 Desenvolvedor
-
-**Paulo Henrique**
-
-- GitHub: [@phzdev7](https://github.com/phzdev7)
-- LinkedIn: [Paulo Henrique](https://www.linkedin.com/in/paulo-henrique-alves-rodrigues/)
-
----
-
-*FreteFlow API — Construindo conhecimento através da prática.*
+> Observação: os endpoints estão implementados no código. O funcionamento precisa ser validado por testes.teFlow API — Construindo conhecimento através da prática.*
